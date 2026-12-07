@@ -9,7 +9,6 @@ I build production systems — and occasionally start projects I absolutely did 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/thecodekaizen)
 [![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://twitter.com/thecodekaizen)
 [![Medium](https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/builtbytheweekends)
-[![Beyond Staging](https://img.shields.io/badge/beyondstaging.xyz-181717?style=flat-square&logo=googlechrome&logoColor=white)](https://beyondstaging.xyz)
 
 </div>
 
@@ -38,9 +37,9 @@ Currently deep in **production AI systems** — agents, evals, model routing —
 
 <div align="center">
 
-| [Beyond Staging](https://beyondstaging.xyz) | [Built By The Weekends](https://instagram.com/builtbytheweekends) | [Life Outside The Code](https://instagram.com/lifeoutsidethecode) |
-|:---:|:---:|:---:|
-| Field notes from production | *I wonder if I can build this* | More to a person than their work |
+| [Built By The Weekends](https://instagram.com/builtbytheweekends) | [Life Outside The Code](https://instagram.com/lifeoutsidethecode) |
+|:---:|:---:|
+| *I wonder if I can build this* | More to a person than their work |
 
 </div>
 
