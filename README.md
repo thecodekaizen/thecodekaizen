@@ -1,67 +1,36 @@
 <div align="center">
 
-# 👋 Hey, I'm Vishnu Sharma
+# Vishnu Sharma
 
-### Backend · Distributed Systems · AI Engineering
+**Backend · Distributed Systems · AI Engineering**
 
-**I build production systems, explore ideas, and occasionally start projects I absolutely did not need to start.**
+I build production systems — and occasionally start projects I absolutely did not need to start.
 
-<br>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-thecodekaizen-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)](https://linkedin.com/in/thecodekaizen)
-[![X](https://img.shields.io/badge/X-@thecodekaizen-000000?style=flat-square\&logo=x\&logoColor=white)](https://twitter.com/thecodekaizen)
-[![Medium](https://img.shields.io/badge/Medium-BuiltByTheWeekends-000000?style=flat-square\&logo=medium\&logoColor=white)](https://medium.com/builtbytheweekends)
-![Profile Views](https://komarev.com/ghpvc/?username=thecodekaizen\&style=flat-square\&label=PROFILE+VIEWS)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/thecodekaizen)
+[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://twitter.com/thecodekaizen)
+[![Medium](https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/builtbytheweekends)
+[![Beyond Staging](https://img.shields.io/badge/beyondstaging.xyz-181717?style=flat-square&logo=googlechrome&logoColor=white)](https://beyondstaging.xyz)
 
 </div>
 
----
-
-## `> whoami`
-
-```yaml
-name: Vishnu Sharma
-handle: thecodekaizen
-role: Senior Software Engineer · Forward Deployed Engineer
-
-focus:
-  - Backend Engineering
-  - Distributed Systems
-  - AI Engineering
-  - Developer Infrastructure
-
-currently_exploring:
-  - Production AI Systems
-  - Agents & Evals
-  - Golang
-  - System Design
-  - Developer Tools
-  - Indie Products
-
-philosophy: "Learn → Build → Break → Understand → Repeat"
-```
-
----
-
-## `> tech --stack`
-
 <div align="center">
 
-### Languages
-
-<img src="https://skillicons.dev/icons?i=elixir,go,python,java,ts,js,dart,rust&perline=8" />
-
-<br>
-
-### Backend · Web · Data
-
-<img src="https://skillicons.dev/icons?i=postgres,redis,mongodb,nodejs,nextjs,react,graphql&perline=8" />
+Senior Software Engineer · Forward Deployed Engineer<br>
+Currently deep in **production AI systems** — agents, evals, model routing — and writing a lot of **Go**.
 
 <br>
 
-### Infrastructure
+<img src="https://skillicons.dev/icons?i=go,elixir,python,ts,rust,postgres,redis,kubernetes,docker,gcp,terraform&perline=11" />
 
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,gcp,terraform,git,github,gitlab&perline=8" />
+<br><br>
+
+<img width="49%" src="profile-summary-card-output/github_dark/3-stats.svg" />
+<img width="49%" src="profile-summary-card-output/github_dark/2-most-commit-language.svg" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github-contribution-grid-snake-dark.svg">
+  <img alt="Contribution graph" src="profile-summary-card-output/github-contribution-grid-snake.svg">
+</picture>
 
 </div>
 
@@ -69,151 +38,14 @@ philosophy: "Learn → Build → Break → Understand → Repeat"
 
 <div align="center">
 
-`Phoenix` · `RabbitMQ` · `ClickHouse` · `ArgoCD` · `WebSockets` · `REST`
+| [Beyond Staging](https://beyondstaging.xyz) | [Built By The Weekends](https://instagram.com/builtbytheweekends) | [Life Outside The Code](https://instagram.com/lifeoutsidethecode) |
+|:---:|:---:|:---:|
+| Field notes from production | *I wonder if I can build this* | More to a person than their work |
 
-`LLMs` · `RAG` · `Agents` · `Evals` · `Observability` · `Model Routing`
-
-</div>
-
----
-
-## `> github --stats`
-
-<div align="center">
-  <img src="profile-summary-card-output/github_dark/0-profile-details.svg" />
 </div>
 
 <br>
 
 <div align="center">
-  <img width="49%" src="profile-summary-card-output/github_dark/1-repos-per-language.svg" />
-  <img width="49%" src="profile-summary-card-output/github_dark/2-most-commit-language.svg" />
-</div>
-
-<br>
-
-<div align="center">
-  <img width="49%" src="profile-summary-card-output/github_dark/3-stats.svg" />
-  <img width="49%" src="profile-summary-card-output/github_dark/4-productive-time.svg" />
-</div>
-
----
-
-## `> github --activity`
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="profile-summary-card-output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="profile-summary-card-output/github-contribution-grid-snake.svg">
-  </picture>
-</div>
-
----
-
-## `> interests`
-
-```text
-Backend Architecture       ████████████████████
-Distributed Systems        ████████████████████
-AI Systems                 ███████████████████░
-Databases                  ██████████████████░░
-Developer Infrastructure   ██████████████████░░
-Developer Tools            █████████████████░░░
-Indie Products             ████████████████░░░░
-Random Rabbit Holes        ████████████████████
-```
-
-I enjoy thinking about:
-
-`queues` · `caching` · `consistency` · `databases` · `retries` · `observability`
-
-`scalability` · `agents` · `RAG` · `evals` · `LLM orchestration` · `developer experience`
-
----
-
-## `> ls ~/building`
-
-I like turning curiosity into software.
-
-```text
-🤖  AI Agents
-🧰  Developer Tools
-⚡  Micro-SaaS
-🔬  Scientific Computing
-👁️  Computer Vision
-🤖  Robotics
-🌐  Internet Experiments
-🧪  Things that may or may not become companies
-```
-
----
-
-## `> ls ~/worlds`
-
-### ⚙️ Beyond Staging
-
-**Field notes from production.**
-
-Backend · Distributed Systems · AI Systems · FDE · Infrastructure
-
-[![Beyond Staging](https://img.shields.io/badge/beyondstaging.xyz-Visit-181717?style=flat-square\&logo=googlechrome\&logoColor=white)](https://beyondstaging.xyz)
-
-### ⚡ Built By The Weekends
-
-**I wonder if I can build this.**
-
-Experiments · Products · Science · Technology · Curiosity
-
-[![Instagram](https://img.shields.io/badge/@builtbytheweekends-Follow-E4405F?style=flat-square\&logo=instagram\&logoColor=white)](https://instagram.com/builtbytheweekends)
-
-### 🌱 Life Outside The Code
-
-**There is more to a person than what they do for work.**
-
-Learning · Movement · Books · Experiences · Curiosity
-
-[![Instagram](https://img.shields.io/badge/@lifeoutsidethecode-Follow-E4405F?style=flat-square\&logo=instagram\&logoColor=white)](https://instagram.com/lifeoutsidethecode)
-
----
-
-## `> cat philosophy.txt`
-
-> I'm less interested in knowing everything than in staying curious enough to keep learning.
-
-Technology changes.
-Careers change.
-People change.
-
-So I like the idea behind **Kaizen**:
-
-```text
-learn something
-      ↓
-build something
-      ↓
-break something
-      ↓
-understand it better
-      ↓
-repeat
-```
-
----
-
-<div align="center">
-
-### `while (alive) { learn(); build(); explore(); }`
-
-**One experiment at a time.**
-
-<br>
-
-![GitHub followers](https://img.shields.io/github/followers/thecodekaizen?style=flat-square\&logo=github\&label=FOLLOWERS)
-![GitHub User's stars](https://img.shields.io/github/stars/thecodekaizen?affiliations=OWNER\&style=flat-square\&logo=github\&label=STARS)
-
-<br>
-
-<sub>⚡ Probably building something I absolutely did not need to start.</sub>
-
+<sub><code>learn → build → break → understand → repeat</code></sub>
 </div>
